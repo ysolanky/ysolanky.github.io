@@ -64,10 +64,11 @@ const fakeLocations = [
   "Yosemite Valley",
   "Box Box Box",
   "Spa-Francorchamps",
+  "Boston, Massachusetts",
 ];
 
 const LocationPin = () => {
-  const [location, setLocation] = useState("Boston, Massachusetts");
+  const [location, setLocation] = useState("San Francisco, California");
   const [isGlitching, setIsGlitching] = useState(false);
   const shuffled = useRef([]);
   const index = useRef(0);
@@ -82,7 +83,7 @@ const LocationPin = () => {
     index.current += 1;
     if (index.current >= shuffled.current.length) {
       setTimeout(() => {
-        setLocation("Boston, Massachusetts");
+        setLocation("San Francisco, California");
         shuffled.current = [];
         index.current = 0;
       }, 1500);

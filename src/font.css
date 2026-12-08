@@ -2,5 +2,5 @@
     font-family: 'CustomFont';
     font-display: swap;
     src: local('CustomFont'),
-         url('./fonts/Pixter.ttf');
+         url('./fonts/Pixterw.woff') format('woff');
 }
